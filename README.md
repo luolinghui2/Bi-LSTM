@@ -1,0 +1,1 @@
+A Python project for automatic atrial fibrillation (AF) signal detection using Bi-LSTM networks. Focuses on accurate AF identification from physiological signals, leveraging bidirectional LSTM's sequential learning. Includes model code, preprocessing, and evaluation scripts. Aids cardiac signal analysis research.
